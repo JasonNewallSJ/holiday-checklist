@@ -39,6 +39,7 @@ pre{overflow-x:auto}
 .bar b{display:flex;justify-content:space-between;font-weight:800}
 .track{height:16px;border-radius:999px;background:rgba(255,255,255,.22);overflow:hidden}
 .fill{height:100%;width:0;background:repeating-linear-gradient(45deg,#fff 0 10px,#ffd2d9 10px 20px);border-radius:999px;transition:width .4s}
+.cpt{min-height:44px;padding:8px 20px;margin-bottom:16px;border-radius:999px;border:0;background:var(--gold);color:#1d1b19;font-weight:800}
 .prize{background:var(--grn);border:2px dashed var(--gold);border-radius:16px;padding:14px 18px;font-weight:600}
 .prize strong{color:var(--gold)}
 .tree{width:100%;max-width:360px;justify-self:center}
@@ -66,6 +67,7 @@ pre{overflow-x:auto}
       <div class="bars">
         <div class="bar"><b><span id="pN">Tayla's progress</span><span id="pP">0%</span></b><div class="track"><div class="fill" id="fP"></div></div></div>
       </div>
+      <button class="cpt" id="tally">📋 Copy my tally for Teams</button>
       <div class="prize">🎁 The prize: <strong>an early finish for both of you</strong>, 30 minutes early on a day of your choice next week. You both need to hit every line.</div>
     </div>
     <div>
@@ -337,6 +339,14 @@ document.addEventListener("click",ev=>{
   if(b.id.startsWith("w-")||b.id.startsWith("t-")){S.who=b.id.slice(2);save();snap();render();return}
   if(b.dataset.d){const it=ITEMS.find(x=>x.id===b.dataset.i);setVal(it.id,val(S.who,it)+(+b.dataset.d));render();$("in-"+it.id)?.focus();return}
   if(b.dataset.k){const id=b.dataset.k;setVal(id,S[S.who][id]?0:1);render();document.querySelector(`[data-k="${id}"]`)?.focus();return}
+  if(b.id==="tally"){
+    const p=S.who,v=pct(p),n=Math.round(v*10);
+    const lines=ITEMS.map(it=>{const x=val(p,it),ok=frac(p,it)>=1;return (ok?"✅ ":"⬜ ")+it.t+(it.n?` ${x}/${it.n}`:"")});
+    const txt=`🎄 ${p}'s blitz tally: ${Math.round(v*100)}%\n${"🌟".repeat(n)}${"▫️".repeat(10-n)}\n\n${lines.join("\n")}`;
+    const old=b.textContent;
+    navigator.clipboard.writeText(txt).then(()=>{b.textContent="Copied! Paste it in Teams 🎅"}).catch(()=>{b.textContent="Couldn't copy, screenshot instead"}).finally(()=>setTimeout(()=>b.textContent=old,2000));
+    return;
+  }
   if(b.id==="reset"){S[S.who]={};save();snap();render();return}
   if(b.classList.contains("cp")){
     const box=b.closest(".code,.msg"),txt=box.querySelector("pre,p").textContent;
