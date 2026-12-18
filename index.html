@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Christmas BD blitz</title>
+<meta name="claude:search" content="A festive one-day sourcing and business development checklist for two recruitment consultants. Each person picks their name, counts up targets like InMails, connection requests and spec-outs, and a Christmas tree lights up as the pair progress towards an early finish. Red and green holiday design with snow, copy-paste LinkedIn searches and message starters. Also known as a blitz day tracker or activity challenge.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1a13);--ink:light-dark(#1d1b19,#f4efe6);--red:light-dark(#b3122e,#a3182f);--grn:light-dark(#0d5c3a,#123b29);--gold:#f2b632;--pan:light-dark(#f2f7f3,#11281d);--mute:light-dark(#5b5853,#bdb6aa);--line:light-dark(#dfe6e0,#23402f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Mountains of Christmas",Georgia,serif;line-height:1.05;margin:0 0 .4em}
+h2{font-size:clamp(30px,4.2vw,42px)}
+h3{margin:0 0 .3em;font-size:19px}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+pre{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,56px);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(40px,6vw,52px)}
+.hero p{margin:.2em 0 1em;max-width:34em}
+.who{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px}
+.who button{min-height:44px;padding:8px 22px;border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;font-weight:800}
+.who button[aria-pressed=true]{background:#fff;color:var(--red)}
+.bars{display:grid;gap:12px;margin-bottom:18px}
+.bar b{display:flex;justify-content:space-between;font-weight:800}
+.track{height:16px;border-radius:999px;background:rgba(255,255,255,.22);overflow:hidden}
+.fill{height:100%;width:0;background:repeating-linear-gradient(45deg,#fff 0 10px,#ffd2d9 10px 20px);border-radius:999px;transition:width .4s}
+.prize{background:var(--grn);border:2px dashed var(--gold);border-radius:16px;padding:14px 18px;font-weight:600}
+.prize strong{color:var(--gold)}
+.tree{width:100%;max-width:360px;justify-self:center}
+.tree .b{fill:#5a2a2a;transition:fill .3s}
+.tree .b.on{fill:var(--gold)}
+.tree .b.on.r{fill:#ff4d6d}
+.tree .b.on.w{fill:#fff}
+.tree #star{fill:#7a5a1a;transition:fill .3s}
+.tree #star.on{fill:var(--gold)}
+.lights{text-align:center;font-weight:800;margin-top:6px}
+.snow i{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.75;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh)}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.tree{max-width:240px}}
+</style>
+<header class="band hero">
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <h1>The Christmas BD Blitz</h1>
+      <p>Tayla and Emily, Monday 21 December. One day, one shared list. If something urgent lands, move it to Tuesday 22 and say so in the chat.</p>
+      <div class="who" role="group" aria-label="Whose checklist">
+        <button id="w-Tayla" aria-pressed="true">I'm Tayla</button>
+        <button id="w-Emily" aria-pressed="false">I'm Emily</button>
+      </div>
+      <div class="bars">
+        <div class="bar"><b><span>Tayla</span><span id="pT">0%</span></b><div class="track"><div class="fill" id="fT"></div></div></div>
+        <div class="bar"><b><span>Emily</span><span id="pE">0%</span></b><div class="track"><div class="fill" id="fE"></div></div></div>
+      </div>
+      <div class="prize">🎁 The prize: <strong>an early finish for both of you</strong>, 30 minutes early on a day of your choice next week. You both need to hit every line.</div>
+    </div>
+    <div>
+      <svg class="tree" viewBox="0 0 300 380" role="img" aria-label="Christmas tree that lights up as you both progress">
+        <defs>
+          <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0e6b43"/><stop offset="1" stop-color="#083d27"/></linearGradient>
+        </defs>
+        <ellipse cx="150" cy="362" rx="110" ry="12" fill="rgba(0,0,0,.22)"/>
+        <rect x="132" y="318" width="36" height="44" rx="4" fill="#6b3b1f"/>
+        <rect x="150" y="318" width="18" height="44" rx="4" fill="#4e2914"/>
+        <path d="M150 40 C120 90 92 120 70 140 L230 140 C208 120 180 90 150 40Z" fill="url(#g)"/>
+        <path d="M150 100 C112 160 76 196 48 222 L252 222 C224 196 188 160 150 100Z" fill="url(#g)"/>
+        <path d="M150 170 C104 238 60 280 26 316 L274 316 C240 280 196 238 150 170Z" fill="url(#g)"/>
+        <path d="M84 132 Q150 158 214 128 M64 212 Q150 246 236 208 M42 300 Q150 340 258 292" stroke="#f2b632" stroke-width="3" fill="none" opacity=".7"/>
+        <g id="balls"></g>
+        <polygon id="star" points="150,6 159,30 185,30 164,45 172,70 150,55 128,70 136,45 115,30 141,30"/>
+      </svg>
+      <div class="lights" id="lit">0 of 24 lights on</div>
+    </div>
+  </div>
+</header>
+
+<style>
+.how{background:var(--grn);color:#fff}
+.how ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;list-style:none;padding:0;margin:0}
+.how li{background:rgba(255,255,255,.08);border-radius:14px;padding:14px 16px}
+.how li b{display:block;color:var(--gold)}
+</style>
+<section class="band how">
+  <div class="wrap">
+    <h2>How the blitz works</h2>
+    <ul>
+      <li><b>Same list, same targets</b>Targets are per person and you both have the exact same list, in your own lane.</li>
+      <li><b>Tally at 12:30 and 17:00</b>Post your numbers in the group chat with Jason and Kirsty. Screenshots of sent InMails, connections and sequences count as proof.</li>
+      <li><b>Stuck? Shout</b>Kirsty is around on Wednesday and Jason is checking the chat. Post it there rather than waiting.</li>
+      <li><b>Work it as a team</b>Split target lists so you don't message the same people, and share any message that gets a good response.</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.lists .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.lists .intro{grid-column:1/-1}
+.card{background:var(--pan);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.card ul{margin:.2em 0 .8em;padding-left:1.2em}
+.card .x{color:var(--mute)}
+.naughty{border:2px solid var(--red)}
+.bd{background:var(--gold);color:#1d1b19;border-radius:18px;padding:18px 20px;grid-column:1/-1;font-weight:600}
+.bd h3{font-family:"Mountains of Christmas",Georgia,serif;font-size:28px}
+</style>
+<section class="band lists" id="nice">
+  <div class="wrap">
+    <div class="intro">
+      <h2>The Nice List: who you're sourcing</h2>
+      <p>Start with engineers at JPMorgan and Goldman Sachs who could move to a fund or prop firm. Stay in your own lane. Early promotion is the big signal: VP with under 8 years since their bachelor's, ED with under 15.</p>
+    </div>
+    <div class="card">
+      <h3>🐍 Emily: Python only</h3>
+      <ul>
+        <li>Python quant developers: pricing, risk, analytics, backtesting, research tooling</li>
+        <li>Python software engineers in front office or trading teams</li>
+        <li>Strats engineers where Python is the main language (Strats is Goldman's name for its quant and engineering teams)</li>
+      </ul>
+      <div class="x">Not for Emily: anyone whose main language is C++ or Java, data engineers and ML engineers.</div>
+    </div>
+    <div class="card">
+      <h3>🤖 Tayla: data and AI/ML</h3>
+      <ul>
+        <li>Data engineers and data platform engineers</li>
+        <li>ML engineers, AI and LLM engineers, MLOps</li>
+        <li>kdb+ developers (kdb+ is the time-series database banks use for market data)</li>
+      </ul>
+      <div class="x">Not for Tayla: data analysts, BI or reporting-only roles, Python quant devs.</div>
+    </div>
+    <div class="card naughty">
+      <h3>🚫 The Naughty List (both of you)</h3>
+      <ul>
+        <li>Production or application support, QA and test, business analysts, project and delivery managers</li>
+        <li>People managers who no longer code</li>
+        <li>Anyone at a firm on the do-not-contact list</li>
+        <li>Anyone already in a live process with the desk</li>
+      </ul>
+    </div>
+    <div class="bd">
+      <h3>BD: mostly banks, but a meeting is a meeting</h3>
+      Point most of your client outreach at banks, and check the do-not-contact list before adding one. If a trading firm (prop, HFT, hedge fund) bites, take it. Go crazy.
+    </div>
+  </div>
+</section>
+
+<style>
+.check{background:var(--pan);border-block:1px solid var(--line)}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.tabs button{min-height:44px;padding:8px 20px;border-radius:999px;border:2px solid var(--red);background:transparent;color:var(--ink);font-weight:800}
+.tabs button[aria-selected=true]{background:var(--red);color:#fff}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.grp{background:var(--bg);border-radius:18px;padding:16px 18px;border:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-top:1px dashed var(--line)}
+.row:first-of-type{border-top:0}
+.row .t{font-weight:600}
+.row .s{color:var(--mute);font-size:14px}
+.row.done .t::before{content:"⭐ "}
+.row.done .t{color:var(--grn)}
+:root[data-theme=dark] .row.done .t{color:var(--gold)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .row.done .t{color:var(--gold)}}
+.ctr{display:flex;align-items:center;gap:6px}
+.ctr button{width:44px;height:44px;border-radius:50%;border:0;background:var(--red);color:#fff;font-size:22px;font-weight:800;line-height:1}
+.ctr input{width:64px;height:44px;text-align:center;font:800 16px Nunito,sans-serif;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.ctr span{color:var(--mute);font-size:14px;white-space:nowrap}
+.tick{width:44px;height:44px;border-radius:12px;border:2px solid var(--red);background:var(--bg);color:var(--red);font-size:22px;font-weight:800}
+.tick[aria-pressed=true]{background:var(--grn);border-color:var(--grn);color:var(--gold)}
+.reset{margin-top:16px;background:none;border:0;color:var(--mute);text-decoration:underline;min-height:44px}
+.note{font-size:14px;color:var(--mute);margin-top:6px}
+</style>
+<section class="band check" id="list">
+  <div class="wrap">
+    <h2>Santa's checklist</h2>
+    <div class="tabs" role="tablist" aria-label="Checklist owner">
+      <button role="tab" id="t-Tayla" aria-selected="true">Tayla's list</button>
+      <button role="tab" id="t-Emily" aria-selected="false">Emily's list</button>
+    </div>
+    <div class="groups" id="groups"></div>
+    <p class="note">Your ticks save in your own browser only. The chat tally at 12:30 and 17:00 is the official count.</p>
+    <button class="reset" id="reset">Reset this list</button>
+  </div>
+</section>
+
+<style>
+.day .steps{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:center}
+.step time{font-weight:800;color:var(--red)}
+.step div{background:var(--pan);border-left:6px solid var(--grn);border-radius:10px;padding:10px 14px}
+.step.chk div{border-left-color:var(--gold);font-weight:800}
+@media(max-width:520px){.step{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="band day">
+  <div class="wrap">
+    <h2>The day, elf-style</h2>
+    <div class="steps">
+      <div class="step"><time>08:30 to 09:00</time><div>Build lists and split them between you</div></div>
+      <div class="step"><time>09:00 to 11:00</time><div>Connections and InMails</div></div>
+      <div class="step"><time>11:00 to 12:30</time><div>Custom emails, re-engagements, mailshot</div></div>
+      <div class="step chk"><time>12:30</time><div>Tally in the chat</div></div>
+      <div class="step"><time>13:30 to 15:30</time><div>Hiring managers, spec-outs, January follow-ups</div></div>
+      <div class="step"><time>15:30 to 16:30</time><div>Sequences and messages to existing connections</div></div>
+      <div class="step chk"><time>17:00</time><div>Final tally in the chat</div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.srch{background:var(--grn);color:#fff}
+.code{background:rgba(0,0,0,.28);border-radius:14px;padding:14px 16px;margin:0 0 16px}
+.code header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px;font-weight:800}
+.code pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;color:#fff}
+.cp{min-height:44px;padding:6px 16px;border-radius:999px;border:0;background:var(--gold);color:#1d1b19;font-weight:800;flex:none}
+</style>
+<section class="band srch">
+  <div class="wrap">
+    <h2>Copy-paste searches</h2>
+    <p>In LinkedIn Recruiter, set Current company to JPMorgan Chase &amp; Co. and Goldman Sachs and location to London, then paste into keywords.</p>
+    <div class="code"><header>Emily, Python only <button class="cp">Copy</button></header><pre>Python AND ("quantitative developer" OR "quant developer" OR "python developer" OR "python engineer" OR "software engineer" OR strats) AND ("front office" OR trading OR pricing OR risk OR analytics OR backtesting OR "quantitative research") NOT ("C++ developer" OR "Java developer" OR "data engineer" OR "machine learning engineer" OR "production support" OR "application support" OR QA OR "test engineer" OR "business analyst" OR "project manager" OR recruiter)</pre></div>
+    <div class="code"><header>Tayla, data and AI/ML <button class="cp">Copy</button></header><pre>("data engineer" OR "data platform" OR "machine learning" OR "ML engineer" OR "AI engineer" OR LLM OR MLOps OR kdb) AND (Python OR Java OR Scala OR Spark) NOT ("data analyst" OR "BI developer" OR "reporting analyst" OR "production support" OR QA OR "business analyst" OR "project manager" OR recruiter)</pre></div>
+    <div class="code"><header>Hiring managers: start with banks in the company filter, then trading firms <button class="cp">Copy</button></header><pre>Title: ("head of" OR director OR "executive director" OR "managing director" OR "team lead" OR "engineering lead")
+Keywords: ("electronic trading" OR "trading technology" OR quant OR python OR "data engineering" OR "machine learning" OR AI)</pre></div>
+  </div>
+</section>
+
+<style>
+.msgs .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.msg{background:var(--pan);border-radius:18px;padding:16px 18px;border-top:6px solid var(--red);display:flex;flex-direction:column;gap:10px}
+.msg:nth-child(even){border-top-color:var(--grn)}
+.msg p{margin:0;flex:1}
+.msg .cp{align-self:flex-start}
+</style>
+<section class="band msgs">
+  <div class="wrap">
+    <h2>Message starters</h2>
+    <p>Short and curious. Pitch one role, not a list. Swap the brackets for something specific to the person.</p>
+    <div class="grid">
+      <div class="msg"><h3>Connection note</h3><p>Hi [name], I work with engineering teams at banks, hedge funds and trading firms in London. Your work on [specific thing] caught my eye. Happy to connect.</p><button class="cp">Copy</button></div>
+      <div class="msg"><h3>InMail</h3><p>Hi [name], I'm working on a [role] at a [bank / fund / prop firm] in London. The team builds [one line on the work] in [Python / data stack]. Given your work on [specific thing], thought it might be worth a look. Open to a quick chat in January?</p><button class="cp">Copy</button></div>
+      <div class="msg"><h3>Re-engagement</h3><p>Hi [name], hope you're well. It's been a while since we spoke about [firm / role]. January is looking busy in [area], so wanted to check in on how things are with you. Worth a catch-up in the new year?</p><button class="cp">Copy</button></div>
+      <div class="msg"><h3>Other managers in a team you're meeting</h3><p>Hi [name], I'm meeting [colleague] in January to talk through [area] hiring for next year. Would it be useful to grab 15 minutes with you too?</p><button class="cp">Copy</button></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--red);color:#fff;text-align:center}
+.foot p{font-family:"Mountains of Christmas",Georgia,serif;font-size:clamp(26px,4vw,38px);margin:0;line-height:1.15}
+</style>
+<footer class="band foot">
+  <p>Every line hit between you = early finish. Miss one and it's back to the grotto. 🦌</p>
+</footer>
+
+<script>
+{
+const ITEMS=[
+ {g:"Candidate side",id:"c1",t:"Connection requests in your lane",n:25},
+ {g:"Candidate side",id:"c2",t:"InMails",n:50},
+ {g:"Candidate side",id:"c3",t:"Personal LinkedIn messages to existing connections",s:"Run your lane's search on your own connections",n:25},
+ {g:"Candidate side",id:"c4",t:"Custom emails to hotlist or shortlist candidates",n:10},
+ {g:"Candidate side",id:"c5",t:"Niche mailshot, under 50 people",n:1},
+ {g:"Candidate side",id:"c6",t:"Re-engagement emails to past final-round candidates or placements",s:"Ideally 2+ years ago",n:5},
+ {g:"Client side",id:"b1",t:"Hiring manager connections",s:"Mostly banks",n:15},
+ {g:"Client side",id:"b2",t:"Spec-outs to hiring managers",s:"Mostly banks",n:3},
+ {g:"Client side",id:"b5",t:"People enrolled in sequences that run over Christmas",n:50},
+ {g:"Client side",id:"b3",t:"For every January meeting booked, message 3 other managers in that team"},
+ {g:"Client side",id:"b4",t:"January week 1 follow-ups drafted and scheduled for all your clients"},
+ {g:"Every call",id:"l1",t:"Ask every candidate: who else is hiring, who else are you talking to, who's leaving your team, what is your manager struggling to hire?",s:"Post any leads in the chat"},
+ {g:"Extras (both of you, in your lane)",id:"x1",t:"30-person LinkedIn Recruiter project built in your lane",n:30},
+ {g:"Extras (both of you, in your lane)",id:"x2",t:"All remaining InMail credits used before Christmas"},
+ {g:"Extras (both of you, in your lane)",id:"x3",t:"Connections maxed out in your lane"},
+ {g:"Extras (both of you, in your lane)",id:"x4",t:"Every un-called candidate on your lane's shortlists called"}
+];
+const PEOPLE=["Tayla","Emily"],KEY="xmas-blitz-v1",NB=24;
+let S={who:"Tayla",Tayla:{},Emily:{}};
+const $=i=>document.getElementById(i);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const val=(p,it)=>+(S[p][it.id]||0);
+const frac=(p,it)=>it.n?Math.min(val(p,it)/it.n,1):(val(p,it)?1:0);
+const pct=p=>ITEMS.reduce((a,it)=>a+frac(p,it),0)/ITEMS.length;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+
+const BALLS=[[120,92,"r"],[178,96,""],[150,122,"w"],[96,130,""],[204,128,"r"],[110,170,"w"],[190,166,""],[150,190,"r"],[76,204,""],[226,204,"w"],[128,214,""],[174,212,"r"],[84,250,"r"],[216,246,""],[150,246,"w"],[56,290,"w"],[110,276,""],[190,280,"r"],[244,292,""],[150,296,"r"],[96,304,"w"],[204,306,"w"],[130,268,"r"],[170,262,""]];
+$("balls").innerHTML=BALLS.map((b,i)=>`<circle class="b ${b[2]}" id="bl${i}" cx="${b[0]}" cy="${b[1]}" r="8"/>`).join("");
+
+function render(){
+  const p=S.who;
+  for(const q of PEOPLE){
+    $("w-"+q).setAttribute("aria-pressed",q===p);
+    $("t-"+q).setAttribute("aria-selected",q===p);
+  }
+  const groups=[...new Set(ITEMS.map(i=>i.g))];
+  $("groups").innerHTML=groups.map(g=>`<div class="grp"><h3>${esc(g)}</h3>${ITEMS.filter(i=>i.g===g).map(it=>{
+    const v=val(p,it),done=frac(p,it)>=1;
+    const ctl=it.n?`<div class="ctr"><button data-d="-1" data-i="${it.id}" aria-label="Minus one">−</button><input id="in-${it.id}" inputmode="numeric" aria-label="${esc(it.t)} count" data-i="${it.id}" value="${v}"><button data-d="1" data-i="${it.id}" aria-label="Plus one">+</button><span>/ ${it.n}</span></div>`
+      :`<button class="tick" data-k="${it.id}" aria-pressed="${!!v}" aria-label="${esc(it.t)}">${v?"✓":""}</button>`;
+    return `<div class="row${done?" done":""}"><div><div class="t">${esc(it.t)}</div>${it.s?`<div class="s">${esc(it.s)}</div>`:""}</div>${ctl}</div>`;
+  }).join("")}</div>`).join("");
+  paint();
+}
+function paint(){
+  const t=pct("Tayla"),e=pct("Emily");
+  $("pT").textContent=Math.round(t*100)+"%";$("fT").style.width=t*100+"%";
+  $("pE").textContent=Math.round(e*100)+"%";$("fE").style.width=e*100+"%";
+  const lit=Math.round((t+e)/2*NB);
+  for(let i=0;i<NB;i++)$("bl"+i).classList.toggle("on",i<lit);
+  $("star").classList.toggle("on",t>=1&&e>=1);
+  $("lit").textContent=(t>=1&&e>=1)?"Star's on. Early finish unlocked! 🎉":`${lit} of ${NB} lights on`;
+}
+function setVal(id,v){S[S.who][id]=Math.max(0,v|0);save();snap();}
+function snap(){window.claude?.hot?.snapshot?.(()=>S)}
+
+document.addEventListener("click",ev=>{
+  const b=ev.target.closest("button");if(!b)return;
+  if(b.id.startsWith("w-")||b.id.startsWith("t-")){S.who=b.id.slice(2);save();snap();render();return}
+  if(b.dataset.d){const it=ITEMS.find(x=>x.id===b.dataset.i);setVal(it.id,val(S.who,it)+(+b.dataset.d));render();$("in-"+it.id)?.focus();return}
+  if(b.dataset.k){const id=b.dataset.k;setVal(id,S[S.who][id]?0:1);render();document.querySelector(`[data-k="${id}"]`)?.focus();return}
+  if(b.id==="reset"){S[S.who]={};save();snap();render();return}
+  if(b.classList.contains("cp")){
+    const box=b.closest(".code,.msg"),txt=box.querySelector("pre,p").textContent;
+    const old=b.textContent;
+    navigator.clipboard.writeText(txt).then(()=>{b.textContent="Copied!"}).catch(()=>{b.textContent="Select and copy"}).finally(()=>setTimeout(()=>b.textContent=old,1500));
+  }
+});
+document.addEventListener("change",ev=>{
+  const el=ev.target;if(!el.dataset.i)return;
+  setVal(el.dataset.i,parseInt(el.value,10)||0);render();
+});
+
+const sn=$("snow");
+sn.innerHTML=Array.from({length:28},(_,i)=>`<i style="left:${(i*37)%100}%;animation-duration:${6+(i%7)}s;animation-delay:-${(i*1.3)%8}s;transform:scale(${.6+(i%4)*.25})"></i>`).join("");
+
+function start(d){
+  if(d&&d.Tayla)S=d;
+  else{try{const x=JSON.parse(localStorage.getItem(KEY)||"null");if(x&&x.Tayla&&x.Emily)S=x}catch(e){}}
+  render();snap();
+}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
