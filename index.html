@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Christmas BD blitz</title>
-<meta name="claude:search" content="A festive one-day sourcing and business development checklist for two recruitment consultants. Each person picks their name, counts up targets like InMails, connection requests and spec-outs, and a Christmas tree lights up as the pair progress towards an early finish. Red and green holiday design with snow, copy-paste LinkedIn searches and message starters. Also known as a blitz day tracker or activity challenge.">
+<meta name="claude:search" content="A festive one-day sourcing and business development checklist for two recruitment consultants. Each person picks their name, counts up targets like InMails, connection requests and spec-outs, and a Christmas tree lights up as they progress towards an early finish. Red and green holiday design with snow, copy-paste LinkedIn searches and message starters. Also known as a blitz day tracker or activity challenge.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -63,13 +63,12 @@ pre{overflow-x:auto}
         <button id="w-Emily" aria-pressed="false">I'm Emily</button>
       </div>
       <div class="bars">
-        <div class="bar"><b><span>Tayla</span><span id="pT">0%</span></b><div class="track"><div class="fill" id="fT"></div></div></div>
-        <div class="bar"><b><span>Emily</span><span id="pE">0%</span></b><div class="track"><div class="fill" id="fE"></div></div></div>
+        <div class="bar"><b><span id="pN">Tayla's progress</span><span id="pP">0%</span></b><div class="track"><div class="fill" id="fP"></div></div></div>
       </div>
       <div class="prize">🎁 The prize: <strong>an early finish for both of you</strong>, 30 minutes early on a day of your choice next week. You both need to hit every line.</div>
     </div>
     <div>
-      <svg class="tree" viewBox="0 0 300 380" role="img" aria-label="Christmas tree that lights up as you both progress">
+      <svg class="tree" viewBox="0 0 300 380" role="img" aria-label="Christmas tree that lights up as you progress">
         <defs>
           <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0e6b43"/><stop offset="1" stop-color="#083d27"/></linearGradient>
         </defs>
@@ -310,13 +309,13 @@ function render(){
   paint();
 }
 function paint(){
-  const t=pct("Tayla"),e=pct("Emily");
-  $("pT").textContent=Math.round(t*100)+"%";$("fT").style.width=t*100+"%";
-  $("pE").textContent=Math.round(e*100)+"%";$("fE").style.width=e*100+"%";
-  const lit=Math.round((t+e)/2*NB);
+  const p=S.who,o=PEOPLE.find(q=>q!==p),v=pct(p);
+  $("pN").textContent=p+"'s progress";
+  $("pP").textContent=Math.round(v*100)+"%";$("fP").style.width=v*100+"%";
+  const lit=Math.round(v*NB);
   for(let i=0;i<NB;i++)$("bl"+i).classList.toggle("on",i<lit);
-  $("star").classList.toggle("on",t>=1&&e>=1);
-  $("lit").textContent=(t>=1&&e>=1)?"Star's on. Early finish unlocked! 🎉":`${lit} of ${NB} lights on`;
+  $("star").classList.toggle("on",v>=1);
+  $("lit").textContent=v>=1?`Your star's on! Once ${o}'s is too, it's an early finish 🎉`:`${lit} of ${NB} lights on for ${p}`;
 }
 function setVal(id,v){S[S.who][id]=Math.max(0,v|0);save();snap();}
 function snap(){window.claude?.hot?.snapshot?.(()=>S)}
